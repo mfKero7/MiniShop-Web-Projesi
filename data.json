@@ -1,0 +1,271 @@
+[
+  {
+    "id": 1,
+    "ad": "Kablosuz Kulaklık",
+    "kategori": "Elektronik",
+    "fiyat": 1299.9,
+    "aciklama": "Aktif gürültü engelleme ve 30 saate kadar toplam pil ömrü sunan kablosuz kulaklık.",
+    "etiket": "Çok Satan",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 2,
+    "ad": "Akıllı Saat",
+    "kategori": "Elektronik",
+    "fiyat": 2499,
+    "aciklama": "Nabız ve adım takibi, uyku ölçümü ve günlük kullanıma uygun suya dayanıklı tasarım.",
+    "etiket": "Öne Çıkan",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 3,
+    "ad": "20.000 mAh Powerbank",
+    "kategori": "Elektronik",
+    "fiyat": 649.5,
+    "aciklama": "Çift USB çıkışı ve hızlı şarj desteğiyle telefon ve aksesuarlar için taşınabilir güç kaynağı.",
+    "etiket": "Çok Satan",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 4,
+    "ad": "Pamuklu Basic Tişört",
+    "kategori": "Giyim",
+    "fiyat": 249.9,
+    "aciklama": "%100 pamuklu kumaşı ve rahat kesimiyle günlük kullanıma uygun basic tişört.",
+    "varyantTuru": "Beden",
+    "secenekler": ["S", "M", "L", "XL", "XXL"],
+    "etiket": "Günlük Favori",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 5,
+    "ad": "Kapüşonlu Sweatshirt",
+    "kategori": "Giyim",
+    "fiyat": 599,
+    "aciklama": "Yumuşak iç yüzeyi, ayarlanabilir kapüşonu ve kanguru cebiyle sıcak tutan sweatshirt.",
+    "varyantTuru": "Beden",
+    "secenekler": ["S", "M", "L", "XL", "XXL"],
+    "etiket": "Çok Satan",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 6,
+    "ad": "Günlük Spor Ayakkabı",
+    "kategori": "Ayakkabı",
+    "fiyat": 1899,
+    "aciklama": "Hafif tabanı ve nefes alabilen üst yüzeyiyle günlük yürüyüş ve şehir kullanımı için spor ayakkabı.",
+    "varyantTuru": "Numara",
+    "secenekler": ["39", "40", "41", "42", "43", "44", "45"],
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 7,
+    "ad": "Seramik Kupa Seti",
+    "kategori": "Ev ve Yaşam",
+    "fiyat": 329,
+    "aciklama": "Dört parçadan oluşan, günlük kahve ve çay sunumları için uygun seramik kupa seti.",
+    "etiket": "Ev Favorisi",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 8,
+    "ad": "LED Masa Lambası",
+    "kategori": "Ev ve Yaşam",
+    "fiyat": 449.9,
+    "aciklama": "Üç farklı ışık tonu ve ayarlanabilir parlaklık seviyeleriyle çalışma masaları için LED lamba.",
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 9,
+    "ad": "Dekoratif Yastık",
+    "kategori": "Ev ve Yaşam",
+    "fiyat": 199.9,
+    "aciklama": "45 x 45 cm ölçülerinde, çıkarılabilir ve temizlenebilir kılıfa sahip dekoratif yastık.",
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 10,
+    "ad": "Ergonomik Kablosuz Mouse",
+    "kategori": "Elektronik",
+    "fiyat": 549,
+    "aciklama": "Sessiz tıklama tuşları, ayarlanabilir DPI ve günlük çalışma kullanımına uygun ergonomik tasarım.",
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 11,
+    "ad": "Mekanik Oyuncu Klavyesi",
+    "kategori": "Elektronik",
+    "fiyat": 1499,
+    "aciklama": "Dayanıklı tuş anahtarları, ayarlanabilir arka aydınlatma ve kompakt Türkçe Q düzeni.",
+    "etiket": "Çok Satan",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 12,
+    "ad": "Bluetooth Taşınabilir Hoparlör",
+    "kategori": "Elektronik",
+    "fiyat": 899,
+    "aciklama": "Taşınabilir gövde, kablosuz bağlantı ve tek şarjla uzun süreli müzik dinleme deneyimi.",
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 13,
+    "ad": "USB-C Çoklayıcı Adaptör",
+    "kategori": "Elektronik",
+    "fiyat": 799,
+    "aciklama": "USB-A, HDMI ve USB-C bağlantılarını tek gövdede birleştiren kompakt çoklayıcı adaptör.",
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 14,
+    "ad": "Fermuarlı Günlük Hoodie",
+    "kategori": "Giyim",
+    "fiyat": 899,
+    "aciklama": "Yumuşak dokulu kumaş, tam boy fermuar ve iki yan cep ile günlük kullanıma uygun hoodie.",
+    "varyantTuru": "Beden",
+    "secenekler": ["S", "M", "L", "XL", "XXL"],
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 15,
+    "ad": "Straight Fit Jean Pantolon",
+    "kategori": "Giyim",
+    "fiyat": 1299,
+    "aciklama": "Düz paça kesimi ve günlük kullanıma uygun denim kumaşıyla zamansız jean pantolon.",
+    "varyantTuru": "Beden",
+    "secenekler": ["28", "29", "30", "31", "32", "33", "34", "36"],
+    "etiket": "Çok Satan",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 16,
+    "ad": "Oxford Günlük Gömlek",
+    "kategori": "Giyim",
+    "fiyat": 999,
+    "aciklama": "Düğmeli yaka ve pamuk karışımlı kumaşıyla günlük ve smart-casual kombinlere uygun gömlek.",
+    "varyantTuru": "Beden",
+    "secenekler": ["S", "M", "L", "XL", "XXL"],
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 17,
+    "ad": "Hafif Mevsimlik Mont",
+    "kategori": "Giyim",
+    "fiyat": 1799,
+    "aciklama": "Hafif dolgulu yapısı, fermuarlı cepleri ve rüzgârı azaltmaya yardımcı dış yüzeyiyle mevsimlik mont.",
+    "varyantTuru": "Beden",
+    "secenekler": ["S", "M", "L", "XL", "XXL"],
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 18,
+    "ad": "Pamuklu Jogger Pantolon",
+    "kategori": "Giyim",
+    "fiyat": 749,
+    "aciklama": "Ayarlanabilir bel bağı, yan cepleri ve rahat kesimiyle günlük kullanıma uygun jogger pantolon.",
+    "varyantTuru": "Beden",
+    "secenekler": ["S", "M", "L", "XL", "XXL"],
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 19,
+    "ad": "Minimal Günlük Sneaker",
+    "kategori": "Ayakkabı",
+    "fiyat": 1799,
+    "aciklama": "Sade tasarımı, yumuşak iç tabanı ve günlük kombinlere uyumlu dış yüzeyiyle sneaker.",
+    "varyantTuru": "Numara",
+    "secenekler": ["39", "40", "41", "42", "43", "44", "45"],
+    "etiket": "Çok Satan",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 20,
+    "ad": "Koşu Ayakkabısı",
+    "kategori": "Ayakkabı",
+    "fiyat": 2499,
+    "aciklama": "Darbe etkisini azaltmaya yardımcı taban yapısı ve hafif file üst yüzeyiyle koşu antrenmanları için ayakkabı.",
+    "varyantTuru": "Numara",
+    "secenekler": ["39", "40", "41", "42", "43", "44", "45"],
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  },
+  {
+    "id": 21,
+    "ad": "Bağcıklı Günlük Bot",
+    "kategori": "Ayakkabı",
+    "fiyat": 2199,
+    "aciklama": "Bilek hizasında tasarım, bağcıklı kapanış ve kaydırmaz desenli dış taban.",
+    "varyantTuru": "Numara",
+    "secenekler": ["39", "40", "41", "42", "43", "44", "45"],
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 22,
+    "ad": "Klasik Günlük Ayakkabı",
+    "kategori": "Ayakkabı",
+    "fiyat": 1999,
+    "aciklama": "Sade deri görünümlü dış yüzey ve klasik bağcıklı tasarımla günlük ve ofis kombinlerine uygun ayakkabı.",
+    "varyantTuru": "Numara",
+    "secenekler": ["39", "40", "41", "42", "43", "44", "45"],
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 23,
+    "ad": "Hafif Günlük Terlik",
+    "kategori": "Ayakkabı",
+    "fiyat": 499,
+    "aciklama": "Kolay giyilip çıkarılabilen, hafif tabanlı ve günlük kullanıma uygun terlik.",
+    "varyantTuru": "Numara",
+    "secenekler": ["39", "40", "41", "42", "43", "44", "45"],
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 24,
+    "ad": "Çelik Termos 500 ml",
+    "kategori": "Ev ve Yaşam",
+    "fiyat": 699,
+    "aciklama": "Çift katmanlı gövde, sızdırmaz kapak ve günlük taşıma için 500 ml kapasite.",
+    "etiket": "Çok Satan",
+    "etiketTipi": "cok-satan"
+  },
+  {
+    "id": 25,
+    "ad": "Ahşap Masa Düzenleyici",
+    "kategori": "Ev ve Yaşam",
+    "fiyat": 399,
+    "aciklama": "Kalem, not kâğıdı ve küçük masa aksesuarlarını düzenlemek için bölmeli masa düzenleyici.",
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 26,
+    "ad": "Kapaklı Saklama Kutusu",
+    "kategori": "Ev ve Yaşam",
+    "fiyat": 349,
+    "aciklama": "Dolap ve raflarda küçük eşyaları düzenlemek için kapaklı, hafif ve kullanışlı saklama kutusu.",
+    "etiket": "",
+    "etiketTipi": ""
+  },
+  {
+    "id": 27,
+    "ad": "Yumuşak Dokulu TV Battaniyesi",
+    "kategori": "Ev ve Yaşam",
+    "fiyat": 599,
+    "aciklama": "Koltukta ve dinlenme alanlarında kullanıma uygun, yumuşak dokulu hafif battaniye.",
+    "etiket": "Yeni",
+    "etiketTipi": "yeni"
+  }
+]

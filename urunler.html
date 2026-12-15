@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniShop | Ürünler</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛍️%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="index.html">MiniShop</a><nav aria-label="Ana menü"><ul>
+<li><a href="index.html">Ana Sayfa</a></li>
+<li><a href="urunler.html" class="active" aria-current="page">Ürünler</a></li>
+<li><a href="sepet.html">Sepet <span id="cart-count">0</span></a></li>
+<li><button id="tema" class="btn alt" type="button" aria-label="Açık/koyu temayı değiştir">Tema</button></li>
+</ul></nav></div></header>
+<main>
+<h1>Ürünler</h1>
+<div class="toolbar" role="search">
+<label class="sr" for="ara">Ürün ara</label><input id="ara" type="search" placeholder="Ürün ara...">
+<label class="sr" for="kat">Kategori</label><select id="kat"><option value="hepsi">Tüm kategoriler</option></select>
+<label class="sr" for="sirala">Sıralama</label><select id="sirala"><option value="">Varsayılan sıralama</option><option value="artan">Fiyat: düşükten yükseğe</option><option value="azalan">Fiyat: yüksekten düşüğe</option></select></div>
+<p id="sayi"></p><div id="durum" class="msg" aria-live="polite"></div>
+<h2 class="sr">Ürün listesi</h2><div id="urun-grid" class="grid"></div>
+</main>
+<footer><p>&copy; 2026 MiniShop &middot; Web Tasarımı ve Programlama I dönem projesi</p></footer>
+<script src="script.js" defer></script>
+</body>
+</html>

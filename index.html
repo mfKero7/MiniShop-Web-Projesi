@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniShop | Ana Sayfa</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛍️%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="index.html">MiniShop</a><nav aria-label="Ana menü"><ul>
+<li><a href="index.html" class="active" aria-current="page">Ana Sayfa</a></li>
+<li><a href="urunler.html">Ürünler</a></li>
+<li><a href="sepet.html">Sepet <span id="cart-count">0</span></a></li>
+<li><button id="tema" class="btn alt" type="button" aria-label="Açık/koyu temayı değiştir">Tema</button></li>
+</ul></nav></div></header>
+<main>
+<section class="hero"><h1>Günlük ihtiyaçların, tek sepette.</h1>
+<p>Elektronik, giyim, ayakkabı ve ev ürünlerini keşfet, sepetine ekle, siparişini birkaç adımda tamamla.</p>
+<a class="btn" href="urunler.html">Ürünlere göz at</a></section>
+<div id="durum" class="msg" aria-live="polite"></div>
+<section><h2>Öne çıkan ürünler</h2><div id="vitrin" class="grid"></div></section>
+<section><h2>Kategoriler</h2><ul class="cats">
+<li><a class="btn alt" href="urunler.html?k=Elektronik">Elektronik</a></li>
+<li><a class="btn alt" href="urunler.html?k=Giyim">Giyim</a></li>
+<li><a class="btn alt" href="urunler.html?k=Ayakkab%C4%B1">Ayakkabı</a></li>
+<li><a class="btn alt" href="urunler.html?k=Ev%20ve%20Ya%C5%9Fam">Ev ve Yaşam</a></li></ul></section>
+<section><h2>Kargo ve iade</h2><div class="wrap"><table><caption class="sr">Kargo ve iade koşulları</caption>
+<thead><tr><th scope="col">Hizmet</th><th scope="col">Koşul</th><th scope="col">Ücret</th></tr></thead>
+<tbody><tr><td>Standart kargo</td><td>1.000 TL altı siparişler</td><td>49,90 TL</td></tr>
+<tr><td>Ücretsiz kargo</td><td>1.000 TL ve üzeri siparişler</td><td>0 TL</td></tr>
+<tr><td>İade</td><td>Teslimattan sonra 14 gün içinde</td><td>Ücretsiz</td></tr></tbody></table></div></section>
+</main>
+<footer><p>&copy; 2026 MiniShop &middot; Web Tasarımı ve Programlama I dönem projesi</p></footer>
+<script src="script.js" defer></script>
+</body>
+</html>

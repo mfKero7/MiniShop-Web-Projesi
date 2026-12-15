@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniShop | Sepet</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛍️%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="index.html">MiniShop</a><nav aria-label="Ana menü"><ul>
+<li><a href="index.html">Ana Sayfa</a></li>
+<li><a href="urunler.html">Ürünler</a></li>
+<li><a href="sepet.html" class="active" aria-current="page">Sepet <span id="cart-count">0</span></a></li>
+<li><button id="tema" class="btn alt" type="button" aria-label="Açık/koyu temayı değiştir">Tema</button></li>
+</ul></nav></div></header>
+<main>
+<h1 id="sepet-baslik">Sepetim</h1><div id="durum" class="msg" aria-live="polite"></div>
+<div id="bos-sepet" class="empty-cart" hidden>
+
+    <div class="empty-cart-icon" aria-hidden="true">
+        🛍️
+    </div>
+
+    <h2>Sepetiniz henüz boş!</h2>
+
+    <p>
+        Henüz sepetinize bir ürün eklemediniz.
+        Birbirinden güzel ürünlerimizi keşfetmeye başlayın.
+    </p>
+
+    <a href="urunler.html" class="btn">
+        Alışverişe başla
+    </a>
+
+</div>
+<section id="siparis-onay" class="order-confirm" tabindex="-1" aria-labelledby="onay-baslik" hidden>
+<div class="order-check" aria-hidden="true">✓</div>
+<h2 id="onay-baslik">Siparişiniz alındı!</h2>
+<p id="onay-mesaj"></p>
+<p class="order-no">Sipariş numaranız: <strong id="onay-no"></strong></p>
+<h3>Sipariş özeti</h3>
+<ul id="onay-liste" class="order-list"></ul>
+<p class="order-total">Toplam: <strong id="onay-toplam"></strong></p>
+<p>Teslimat adresi: <span id="onay-adres"></span></p>
+<p>Tahmini teslimat süresi: 2–4 iş günü.</p>
+<a class="btn" href="urunler.html">Alışverişe devam et</a>
+</section>
+<div class="cartwrap" id="cartwrap">
+    <section>
+    <h2>Ürünler</h2>
+
+    <div class="wrap"
+         role="region"
+         aria-label="Sepet ürünleri tablosu"
+         tabindex="0">
+
+        <table>
+            <caption class="sr">Sepetteki ürünler</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Ürün</th>
+                    <th scope="col">Fiyat</th>
+                    <th scope="col">Adet</th>
+                    <th scope="col">Tutar</th>
+                    <th scope="col">İşlem</th>
+                </tr>
+            </thead>
+
+            <tbody id="sepet-govde"></tbody>
+        </table>
+    </div>
+
+    <div class="cart-summary" aria-live="polite">
+        <p>
+            <span>Ara toplam</span>
+            <strong id="ara-toplam"></strong>
+        </p>
+
+        <p>
+            <span>Kargo</span>
+            <strong id="kargo"></strong>
+        </p>
+
+        <p>
+            <span>Genel toplam</span>
+            <strong id="genel"></strong>
+        </p>
+    </div>
+</section>
+<section><h2>Teslimat bilgileri</h2>
+<form id="siparis" novalidate>
+<label for="ad">Ad soyad</label><input id="ad" name="ad" autocomplete="name"><span class="error" id="e-ad"></span>
+<label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" autocomplete="email"><span class="error" id="e-eposta"></span>
+<label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" placeholder="05XXXXXXXXX" autocomplete="tel"><span class="error" id="e-telefon"></span>
+<label for="adres">Adres</label><textarea id="adres" name="adres" rows="3" autocomplete="street-address"></textarea><span class="error" id="e-adres"></span>
+<button class="btn" type="submit">Siparişi tamamla</button></form></section></div>
+</main>
+<footer><p>&copy; 2026 MiniShop &middot; Web Tasarımı ve Programlama I dönem projesi</p></footer>
+<script src="script.js" defer></script>
+</body>
+</html>

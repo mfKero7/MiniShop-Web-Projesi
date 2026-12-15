@@ -1,0 +1,256 @@
+:root{--bg:#f1f3ee;--card:#fff;--ink:#14213d;--muted:#5b6478;--accent:#0f766e;--hi:#ffd23f;--line:#14213d;--on:#fff}
+[data-theme=dark]{--bg:#0e1322;--card:#182038;--ink:#eef1f7;--muted:#9aa4bb;--accent:#4fd1c5;--line:#4a5578;--on:#0e1322}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.6 system-ui,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3,.logo{font-family:Georgia,"Times New Roman",serif;line-height:1.2}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+header{background:var(--card);border-bottom:2px solid var(--line);position:sticky;top:0;z-index:5}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;max-width:1100px;margin:auto;padding:.7rem 1rem}
+.logo{font-size:1.5rem;font-weight:700;text-decoration:none;color:var(--ink)}
+nav ul{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:.35rem .8rem;border-radius:6px;text-decoration:none;color:var(--ink)}
+nav a:hover,nav a.active{background:var(--hi);color:#14213d}
+main{max-width:1100px;margin:auto;padding:1.5rem 1rem}
+section{margin-bottom:2.5rem}
+.hero{background:var(--ink);color:var(--bg);border-radius:6px;padding:3rem 2rem}
+.hero h1{margin:0 0 .6rem;font-size:2.6rem;max-width:16ch}
+.hero p{max-width:50ch;margin:0 0 1.2rem}
+.hero .btn{background:var(--hi);color:#14213d;border-color:var(--hi)}
+.btn{display:inline-block;background:var(--accent);color:var(--on);border:2px solid var(--line);border-radius:6px;padding:.45rem 1rem;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.alt{background:var(--card);color:var(--ink)}
+.btn:hover{background:var(--hi);color:#14213d}
+input,select,textarea{padding:.55rem;border:2px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;margin:1rem 0}
+.toolbar input{flex:1;min-width:200px}
+.grid{display:flex;flex-wrap:wrap;gap:1.2rem}
+.card{flex:1 1 400px;max-width:340px;background:var(--card);border:2px solid var(--line);border-radius:6px;box-shadow:5px 5px 0 var(--line);padding:.8rem;display:flex;flex-direction:column;gap:.4rem}
+.card img {width: 100%;height: 250px;object-fit: contain;background: var(--bg);padding: .5rem;border-radius: 6px;}
+.card h3{margin:.2rem 0 0;font-size:1.15rem}
+.card p{margin:0;color:var(--muted);flex:1}
+.tag{align-self:flex-start;font-size:.85rem;font-weight:600;color:var(--accent)}
+.price{align-self:flex-start;background:var(--hi);color:#14213d;font-weight:700;padding:.1rem .6rem;border-radius:4px}
+.cats{display:flex;gap:.8rem;flex-wrap:wrap;list-style:none;padding:0}
+.msg{padding:.7rem 1rem;border:2px solid var(--line);border-radius:6px;background:var(--hi);color:#14213d;margin:1rem 0}
+.msg.err{background:#fecaca;color:#7f1d1d}
+.msg:empty{display:none}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:2px solid var(--line)}
+th,td{padding:.6rem;border-bottom:1px solid var(--line);text-align:left}
+.cartwrap{display:flex;gap:2rem;flex-wrap:wrap;align-items:flex-start}
+.cartwrap>section{flex:1 1 340px;min-width:0}
+form label{display:block;margin-top:.8rem;font-weight:600}
+form input,form textarea{width:100%}
+form .btn{margin-top:1rem}
+.error{display:block;min-height:1.2em;color:#b91c1c;font-size:.85rem}
+[data-theme=dark] .error{color:#fca5a5}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#cart-count{background:var(--ink);color:var(--bg);border-radius:99px;padding:0 .5rem;font-size:.8rem}
+footer{text-align:center;color:var(--muted);padding:2rem 1rem}
+@media(max-width:600px){.hero{padding:2rem 1.2rem}.hero h1{font-size:1.9rem}.card{max-width:100%;flex-basis:100%}}
+/* Sepet sayfası için responsive düzen */
+.cartwrap .wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+}
+
+/* Tablet ve daha küçük ekranlarda bölümleri alt alta yerleştir */
+@media (max-width: 850px) {
+    .cartwrap {
+        flex-direction: column;
+    }
+
+    .cartwrap > section {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .cartwrap .wrap table {
+        min-width: 600px;
+    }
+}
+
+/* Sepet toplamlarını tablodan bağımsız göster */
+.cart-summary {
+    display: grid;
+    gap: .6rem;
+    width: min(100%, 420px);
+    margin: 1rem 0 0 auto;
+    padding: 1rem;
+    border: 2px solid var(--line);
+    border-radius: 6px;
+    background: var(--card);
+}
+
+.cart-summary p {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0;
+}
+
+.cart-summary p:last-child {
+    padding-top: .6rem;
+    border-top: 1px solid var(--line);
+    font-weight: 700;
+}
+/* Ürün kartı üst bilgileri */
+.card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+/* Ürün etiketleri */
+.product-badge {
+    display: inline-block;
+    padding: .25rem .65rem;
+    border-radius: 20px;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.badge-new {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.badge-sale {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-popular {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge-default {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+/* Koyu tema etiketleri */
+[data-theme="dark"] .badge-new {
+    background: #1e3a8a;
+    color: #dbeafe;
+}
+
+[data-theme="dark"] .badge-sale {
+    background: #7f1d1d;
+    color: #fee2e2;
+}
+
+[data-theme="dark"] .badge-popular {
+    background: #78350f;
+    color: #fef3c7;
+}
+
+[data-theme="dark"] .badge-default {
+    background: #374151;
+    color: #f3f4f6;
+}
+
+/* Beden ve numara seçimi */
+.variant-label {
+    display: block;
+    margin-top: .5rem;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.variant-select {
+    width: 100%;
+    margin-top: .2rem;
+}
+
+/* Sepette seçilen beden */
+.cart-variant {
+    display: block;
+    margin-top: .2rem;
+    color: var(--muted);
+    font-size: .85rem;
+}
+
+/* Boş sepet tasarımı */
+.empty-cart {
+    max-width: 620px;
+    margin: 2rem auto;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 5px 5px 0 var(--line);
+}
+
+.empty-cart-icon {
+    font-size: 3.5rem;
+    margin-bottom: .8rem;
+}
+
+.empty-cart h2 {
+    margin: 0 0 .7rem;
+}
+
+.empty-cart p {
+    color: var(--muted);
+    max-width: 42ch;
+    margin: 0 auto 1.3rem;
+}
+
+/* HTML hidden özelliğini koru */
+[hidden] {
+    display: none !important;
+}
+/* Koyu tema - Ana sayfa karşılama alanı */
+[data-theme="dark"] .hero {
+    background: linear-gradient(
+        135deg,
+        #182038 0%,
+        #20334b 55%,
+        #123c3b 100%
+    );
+
+    color: #f1f5f9;
+    border: 1px solid #4a5578;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+[data-theme="dark"] .hero h1 {
+    color: #ffffff;
+}
+
+[data-theme="dark"] .hero p {
+    color: #cbd5e1;
+}
+
+[data-theme="dark"] .hero .btn {
+    background: #ffd23f;
+    color: #14213d;
+    border-color: #ffd23f;
+}
+
+[data-theme="dark"] .hero .btn:hover {
+    background: #ffe17a;
+    border-color: #ffe17a;
+    color: #14213d;
+}
+/* Bildirimler ekranın altında sabit durur; uzun ürün listesinde de görünür */
+#durum{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);z-index:20;width:max-content;max-width:calc(100% - 2rem);margin:0;box-shadow:5px 5px 0 var(--line)}
+
+/* Sipariş onay ekranı */
+.order-confirm{max-width:640px;margin:2rem auto;padding:2rem 1.5rem;text-align:center;background:var(--card);border:2px solid var(--line);border-radius:12px;box-shadow:5px 5px 0 var(--line)}
+.order-confirm:focus{outline:none}
+.order-check{width:72px;height:72px;margin:0 auto 1rem;border-radius:50%;background:#16a34a;color:#fff;font-size:2.6rem;font-weight:700;line-height:72px;animation:pop .4s ease-out}
+.order-no{display:inline-block;padding:.4rem 1rem;border:2px dashed var(--line);border-radius:6px}
+.order-list{list-style:none;margin:0 0 1rem;padding:0;text-align:left}
+.order-list li{padding:.4rem 0;border-bottom:1px solid var(--line)}
+.order-total{font-size:1.1rem}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.order-check{animation:none}}
